@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="COURCHEVEL 5V — restaurants, bars, clubs, activités et expériences dans les cinq villages de Courchevel.">
+  <meta name="theme-color" content="#111a16">
+  <title>COURCHEVEL 5V — Luxury Alpine Lifestyle</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#"><span class="brand-mark">CG</span><span>COURCHEVEL <small>GUIDE</small></span></a>
+    <nav><a href="#explorer">Explorer</a><a href="#experience">L'expérience</a><a href="#tarifs">Abonnements</a></nav>
+    <a class="nav-cta" href="#tarifs">Devenir membre <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-image"></div><div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> FIVE VILLAGES · ONE EXPERIENCE</p>
+        <h1>La montagne.<br><em>À votre façon.</em></h1>
+        <p class="hero-copy">Le guide pour vivre Courchevel pleinement. Les meilleures adresses, les expériences à ne pas manquer et les rendez-vous de la station.</p>
+        <div class="hero-actions"><a class="button gold" href="#explorer">Explorer le guide <b>↗</b></a><a class="button ghost" href="#tarifs">Découvrir les membres</a></div>
+        <div class="hero-note">1850 · MORIOND · VILLAGE · LE PRAZ · LA TANIA</div>
+      </div>
+      <div class="hero-side">SAVOIE · FRANCE <span>45°24′N 6°38′E</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="experience">
+      <div><p class="eyebrow dark">L'ART DE VIVRE À COURCHEVEL</p><h2>Tout Courchevel.<br><em>Dans votre poche.</em></h2></div>
+      <p class="intro-text">Une seule destination pour découvrir où déjeuner, prendre un verre, danser, se détendre ou vivre une expérience inoubliable. Un guide pensé pour les visiteurs, les habitants et les saisonniers.</p>
+    </section>
+
+    <section class="categories section-wrap">
+      <article class="category-card restaurant"><div><span>01 / À TABLE</span><h3>Restaurants</h3><p>De la table étoilée à l'adresse conviviale.</p><a href="#explorer">Découvrir ↗</a></div></article>
+      <article class="category-card nightlife"><div><span>02 / APRÈS-SKI & NUIT</span><h3>Bars & clubs</h3><p>Cocktails, musique et nuits alpines.</p><a href="#explorer">Découvrir ↗</a></div></article>
+      <article class="category-card activities"><div><span>03 / EXPÉRIENCES</span><h3>Activités</h3><p>Sport, détente et aventures en altitude.</p><a href="#explorer">Découvrir ↗</a></div></article>
+    </section>
+
+    <section class="directory section-wrap" id="explorer">
+      <div class="section-heading"><div><p class="eyebrow dark">LE CARNET D'ADRESSES</p><h2>Explorer la station</h2></div><p>Une première sélection de lieux à découvrir.<br>Fiches et informations à confirmer avant publication.</p></div>
+      <div class="filters">
+        <input id="search" type="search" placeholder="Rechercher une adresse..." aria-label="Rechercher">
+        <select id="category" aria-label="Catégorie"><option value="all">Toutes les catégories</option><option value="Restaurant">Restaurants</option><option value="Bar & club">Bars & clubs</option><option value="Activité">Activités</option></select>
+        <select id="village" aria-label="Village"><option value="all">Tous les villages</option><option>1850</option><option>1650</option><option>1550</option><option>1300</option><option>La Tania</option></select>
+      </div>
+      <div class="cards" id="cards"></div>
+      <p class="directory-foot">Les fiches de démonstration ne constituent pas un inventaire exhaustif. Horaires, tarifs, disponibilités et coordonnées doivent être validés auprès de chaque établissement.</p>
+    </section>
+
+    <section class="membership" id="tarifs">
+      <div class="membership-inner">
+        <p class="eyebrow">MEMBERSHIP · 2026 / 2027</p>
+        <h2>Courchevel, <em>en mieux.</em></h2>
+        <p class="membership-lead">Accédez au guide complet et préparez chaque moment de votre séjour.</p>
+        <div class="plans">
+          <article class="plan">
+            <p class="plan-label">LIBERTÉ</p><h3>Mensuel</h3><div class="price">4,99 € <small>/ mois</small></div>
+            <ul><li>Répertoire membre</li><li>Recherche et filtres avancés</li><li>Favoris et carnet personnel</li><li>Agenda et bons plans membres</li></ul>
+            <button class="button outline subscribe" data-plan="monthly">Choisir Mensuel ↗</button>
+          </article>
+          <article class="plan featured">
+            <div class="popular">LE PLUS AVANTAGEUX</div><p class="plan-label">SAISON</p><h3>Pass Saison</h3><div class="price">29,90 € <small>/ saison</small></div>
+            <ul><li>Tous les avantages Mensuel</li><li>Accès pendant toute la saison</li><li>Sélections et nouveautés</li><li>Offres partenaires selon disponibilité</li></ul>
+            <button class="button gold subscribe" data-plan="season">Choisir Pass Saison ↗</button>
+          </article>
+        </div>
+        <p class="fineprint">Tarifs proposés à titre de maquette commerciale. Le paiement réel et l'accès membre ne sont pas activés tant que Stripe, les conditions de vente et la gestion des comptes ne sont pas configurés.</p>
+      </div>
+    </section>
+
+    <section class="pro section-wrap">
+      <div><p class="eyebrow dark">ESPACE PROFESSIONNEL</p><h2>Votre établissement<br><em>mérite sa place.</em></h2><p>Restaurants, bars, clubs, hôtels et prestataires : préparez votre présence dans le guide et valorisez votre établissement auprès des visiteurs de la station.</p><a class="text-link" href="mailto:contact@courchevel5v.fr?subject=Espace%20professionnel">Proposer un établissement ↗</a></div>
+      <div class="pro-box"><span class="pro-icon">✳</span><h3>Vous êtes professionnel ?</h3><p>Demandez une fiche établissement, la mise à jour de vos informations ou une formule de visibilité partenaire.</p><a href="mailto:contact@courchevel5v.fr?subject=Partenariat%20COURCHEVEL%20GUIDE">Nous contacter ↗</a></div>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">CG</span><span>COURCHEVEL <small>GUIDE</small></span></a><p>Luxury Alpine Lifestyle · Courchevel, France</p><div><a href="mailto:contact@courchevel5v.fr">Contact</a><a href="#">Mentions légales à compléter</a><a href="#">Confidentialité à compléter</a></div><small>© 2026 COURCHEVEL 5V. Tous droits réservés.</small></footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
